@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" width="400" height="560">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a0a2e"/>
+      <stop offset="50%" stop-color="#3d1a6e"/>
+      <stop offset="100%" stop-color="#1a0a2e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="35%" r="50%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+    <filter id="blur-light">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="560" fill="url(#bg)"/>
+
+  <!-- Glow -->
+  <rect width="400" height="560" fill="url(#glow)"/>
+
+  <!-- Subtle grid pattern -->
+  <rect width="400" height="560" fill="none"
+    stroke="rgba(212,175,55,0.06)" stroke-width="0.5"
+    stroke-dasharray="1 20"/>
+
+  <!-- Decorative lines -->
+  <line x1="40" y1="0" x2="40" y2="560" stroke="rgba(212,175,55,0.07)" stroke-width="1"/>
+  <line x1="360" y1="0" x2="360" y2="560" stroke="rgba(212,175,55,0.07)" stroke-width="1"/>
+  <line x1="0" y1="80" x2="400" y2="80" stroke="rgba(212,175,55,0.07)" stroke-width="1"/>
+  <line x1="0" y1="480" x2="400" y2="480" stroke="rgba(212,175,55,0.07)" stroke-width="1"/>
+
+  <!-- Central star burst -->
+  <g transform="translate(200, 220)" opacity="0.35">
+    <polygon points="0,-100 18,-35 95,-30 38,15 58,90 0,50 -58,90 -38,15 -95,-30 -18,-35"
+      fill="none" stroke="#D4AF37" stroke-width="1"/>
+    <polygon points="0,-60 11,-21 57,-18 23,9 35,54 0,30 -35,54 -23,9 -57,-18 -11,-21"
+      fill="rgba(212,175,55,0.15)"/>
+  </g>
+
+  <!-- Orbiting circles -->
+  <circle cx="200" cy="220" r="130" fill="none" stroke="rgba(212,175,55,0.12)" stroke-width="1"/>
+  <circle cx="200" cy="220" r="90"  fill="none" stroke="rgba(212,175,55,0.10)" stroke-width="1"/>
+  <circle cx="200" cy="220" r="50"  fill="none" stroke="rgba(212,175,55,0.20)" stroke-width="1"/>
+  <circle cx="200" cy="220" r="8"   fill="rgba(212,175,55,0.6)"/>
+
+  <!-- Edition label -->
+  <text x="200" y="62" font-family="Georgia,serif" font-size="9" letter-spacing="5"
+    fill="rgba(212,175,55,0.6)" text-anchor="middle" text-transform="uppercase">FIRST EDITION</text>
+
+  <!-- Divider -->
+  <line x1="120" y1="72" x2="280" y2="72" stroke="rgba(212,175,55,0.25)" stroke-width="0.5"/>
+
+  <!-- Title -->
+  <text x="200" y="390" font-family="Georgia,serif" font-size="52" font-weight="300"
+    fill="#FFFFFF" text-anchor="middle" letter-spacing="-1">Randomness</text>
+
+  <!-- Subtitle rule -->
+  <line x1="140" y1="408" x2="260" y2="408" stroke="rgba(212,175,55,0.5)" stroke-width="1"/>
+
+  <!-- Genre -->
+  <text x="200" y="430" font-family="Georgia,serif" font-size="11" letter-spacing="4"
+    fill="rgba(212,175,55,0.8)" text-anchor="middle">POETRY COLLECTION</text>
+
+  <!-- Author -->
+  <text x="200" y="510" font-family="Georgia,serif" font-size="14" font-weight="300"
+    fill="rgba(255,255,255,0.55)" text-anchor="middle" letter-spacing="2">Apurwa Mittal</text>
+
+  <!-- Bottom accent -->
+  <rect x="180" y="525" width="40" height="1" fill="rgba(212,175,55,0.4)"/>
+</svg>

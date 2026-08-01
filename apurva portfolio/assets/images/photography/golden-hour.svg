@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%"   stop-color="#1a0533"/>
+      <stop offset="30%"  stop-color="#7b2d5e"/>
+      <stop offset="55%"  stop-color="#e8673a"/>
+      <stop offset="75%"  stop-color="#f7a84a"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="42%" cy="62%" r="18%">
+      <stop offset="0%"   stop-color="#fff8dc" stop-opacity="1"/>
+      <stop offset="40%"  stop-color="#FFD700" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FF8C00" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sunHalo" cx="42%" cy="62%" r="35%">
+      <stop offset="0%"   stop-color="#FFD700" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+    <linearGradient id="ground" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%"   stop-color="#2d1b0a"/>
+      <stop offset="100%" stop-color="#0f0704"/>
+    </linearGradient>
+    <filter id="glow-sun">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Sky gradient -->
+  <rect width="600" height="800" fill="url(#sky)"/>
+
+  <!-- Sun halo -->
+  <ellipse cx="252" cy="496" rx="200" ry="200" fill="url(#sunHalo)"/>
+
+  <!-- Sun -->
+  <circle cx="252" cy="496" r="64" fill="url(#sun)" filter="url(#glow-sun)"/>
+  <circle cx="252" cy="496" r="42" fill="#fff8b0" opacity="0.85"/>
+
+  <!-- Horizon clouds -->
+  <ellipse cx="480" cy="460" rx="90" ry="22" fill="rgba(255,200,120,0.2)"/>
+  <ellipse cx="100" cy="440" rx="70" ry="18" fill="rgba(255,160,80,0.18)"/>
+  <ellipse cx="350" cy="420" rx="110" ry="25" fill="rgba(255,140,80,0.15)"/>
+
+  <!-- Water reflection band -->
+  <rect x="0" y="600" width="600" height="200" fill="url(#ground)"/>
+  <rect x="0" y="592" width="600" height="30" fill="rgba(232,103,58,0.4)"/>
+
+  <!-- Sun reflection on water -->
+  <ellipse cx="252" cy="620" rx="40" ry="80" fill="rgba(255,215,0,0.25)"/>
+  <ellipse cx="252" cy="680" rx="20" ry="40" fill="rgba(255,200,50,0.15)"/>
+
+  <!-- Water ripples -->
+  <line x1="100" y1="630" x2="180" y2="630" stroke="rgba(255,200,100,0.2)" stroke-width="1"/>
+  <line x1="350" y1="645" x2="430" y2="645" stroke="rgba(255,200,100,0.15)" stroke-width="1"/>
+  <line x1="60"  y1="668" x2="160" y2="668" stroke="rgba(255,200,100,0.1)"  stroke-width="1"/>
+  <line x1="420" y1="670" x2="500" y2="670" stroke="rgba(255,200,100,0.12)" stroke-width="1"/>
+
+  <!-- Silhouette tree-line left -->
+  <path d="M0 600 Q30 540 60 560 Q80 520 100 545 Q120 490 140 530 Q160 490 180 520 L180 600 Z"
+    fill="#0f0704"/>
+  <!-- Tree-line right -->
+  <path d="M420 600 Q450 510 480 535 Q500 490 520 520 Q545 480 570 510 Q585 500 600 515 L600 600 Z"
+    fill="#0f0704"/>
+
+  <!-- Foreground reeds -->
+  <line x1="50"  y1="800" x2="65"  y2="590" stroke="#1a0a03" stroke-width="3"/>
+  <line x1="80"  y1="800" x2="90"  y2="580" stroke="#1a0a03" stroke-width="2"/>
+  <line x1="520" y1="800" x2="530" y2="595" stroke="#1a0a03" stroke-width="3"/>
+  <line x1="550" y1="800" x2="558" y2="585" stroke="#1a0a03" stroke-width="2"/>
+
+  <!-- Film grain effect suggestion -->
+  <rect width="600" height="800" fill="rgba(0,0,0,0)" opacity="0.03"
+    style="mix-blend-mode:overlay"/>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 840" width="600" height="840">
+  <defs>
+    <linearGradient id="sol-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#2d1b4e"/>
+      <stop offset="40%"  stop-color="#4a2070"/>
+      <stop offset="80%"  stop-color="#6b3490"/>
+      <stop offset="100%" stop-color="#2d1b4e"/>
+    </linearGradient>
+    <radialGradient id="sol-light" cx="50%" cy="38%" r="40%">
+      <stop offset="0%"   stop-color="rgba(180,140,255,0.35)"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+    <filter id="sol-glow">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <filter id="figure-shadow">
+      <feDropShadow dx="0" dy="20" stdDeviation="20" flood-color="rgba(0,0,0,0.5)"/>
+    </filter>
+  </defs>
+
+  <!-- Background gradient -->
+  <rect width="600" height="840" fill="url(#sol-bg)"/>
+  <rect width="600" height="840" fill="url(#sol-light)"/>
+
+  <!-- Geometric rings — concentric circles suggesting isolation -->
+  <circle cx="300" cy="320" r="280" fill="none" stroke="rgba(180,140,255,0.08)" stroke-width="1"/>
+  <circle cx="300" cy="320" r="220" fill="none" stroke="rgba(180,140,255,0.10)" stroke-width="1"/>
+  <circle cx="300" cy="320" r="160" fill="none" stroke="rgba(200,160,255,0.14)" stroke-width="1.5"/>
+  <circle cx="300" cy="320" r="100" fill="none" stroke="rgba(200,160,255,0.18)" stroke-width="1.5"/>
+  <circle cx="300" cy="320" r="50"  fill="none" stroke="rgba(220,180,255,0.25)" stroke-width="1"/>
+
+  <!-- Soft glow behind figure -->
+  <circle cx="300" cy="360" r="120" fill="rgba(180,140,255,0.15)" filter="url(#sol-glow)"/>
+
+  <!-- Stars -->
+  <circle cx="50"  cy="60"  r="1.2" fill="#e0d0ff" opacity="0.8"/>
+  <circle cx="150" cy="30"  r="0.9" fill="#e0d0ff" opacity="0.6"/>
+  <circle cx="230" cy="80"  r="1"   fill="#e0d0ff" opacity="0.7"/>
+  <circle cx="380" cy="20"  r="1.1" fill="#e0d0ff" opacity="0.5"/>
+  <circle cx="480" cy="50"  r="0.8" fill="#e0d0ff" opacity="0.6"/>
+  <circle cx="540" cy="100" r="1"   fill="#e0d0ff" opacity="0.7"/>
+  <circle cx="100" cy="130" r="0.7" fill="#e0d0ff" opacity="0.4"/>
+  <circle cx="550" cy="160" r="0.9" fill="#e0d0ff" opacity="0.5"/>
+  <circle cx="420" cy="140" r="1.2" fill="#e0d0ff" opacity="0.6"/>
+  <circle cx="30"  cy="200" r="0.8" fill="#e0d0ff" opacity="0.4"/>
+
+  <!-- Shooting star -->
+  <line x1="200" y1="50" x2="290" y2="90" stroke="rgba(240,230,255,0.5)" stroke-width="1.5"
+    stroke-linecap="round"/>
+  <circle cx="200" cy="50" r="2" fill="rgba(240,230,255,0.8)"/>
+
+  <!-- Figure silhouette — standing alone, small against vastness -->
+  <g transform="translate(270, 520)" filter="url(#figure-shadow)">
+    <!-- Body -->
+    <rect x="-14" y="-80" width="28" height="90" rx="4" fill="#1a0a2e"/>
+    <!-- Head -->
+    <circle cx="0" cy="-95" r="18" fill="#1a0a2e"/>
+    <!-- Arms at sides -->
+    <rect x="-28" y="-70" width="14" height="55" rx="4" fill="#1a0a2e" transform="rotate(-5)"/>
+    <rect x="14"  y="-70" width="14" height="55" rx="4" fill="#1a0a2e" transform="rotate(5)"/>
+    <!-- Legs -->
+    <rect x="-14" y="8"  width="13" height="65" rx="3" fill="#1a0a2e" transform="rotate(2)"/>
+    <rect x="2"   y="8"  width="13" height="65" rx="3" fill="#1a0a2e" transform="rotate(-2)"/>
+    <!-- Shadow on ground -->
+    <ellipse cx="0" cy="80" rx="22" ry="6" fill="rgba(0,0,0,0.4)" filter="url(#sol-glow)"/>
+  </g>
+
+  <!-- Ground plane -->
+  <rect x="0" y="660" width="600" height="180" fill="rgba(20,10,40,0.7)"/>
+  <path d="M0 660 Q150 640 300 655 Q450 640 600 660 L600 680 Q450 665 300 678 Q150 665 0 680 Z"
+    fill="rgba(40,20,70,0.5)"/>
+
+  <!-- Ground reflection of figure -->
+  <rect x="256" y="660" width="28" height="40" rx="4" fill="rgba(100,60,150,0.15)"/>
+
+  <!-- Mist/fog at ground level -->
+  <ellipse cx="300" cy="665" rx="300" ry="20" fill="rgba(100,60,180,0.12)" filter="url(#sol-glow)"/>
+
+  <!-- Poetic text element — very subtle -->
+  <text x="300" y="790" font-family="Georgia,serif" font-size="11" letter-spacing="6"
+    fill="rgba(200,160,255,0.3)" text-anchor="middle">S O L I T U D E</text>
+</svg>

@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <linearGradient id="night" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%"   stop-color="#060614"/>
+      <stop offset="100%" stop-color="#0e0e2a"/>
+    </linearGradient>
+    <radialGradient id="moon-glow" cx="76%" cy="12%" r="22%">
+      <stop offset="0%"   stop-color="#f5e6a3" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+    <filter id="window-glow">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+  </defs>
+
+  <!-- Night sky -->
+  <rect width="600" height="450" fill="url(#night)"/>
+  <rect width="600" height="450" fill="url(#moon-glow)"/>
+
+  <!-- Stars -->
+  <circle cx="50"  cy="30"  r="1"   fill="#fff" opacity="0.7"/>
+  <circle cx="130" cy="15"  r="1.2" fill="#fff" opacity="0.6"/>
+  <circle cx="220" cy="40"  r="0.8" fill="#fff" opacity="0.8"/>
+  <circle cx="310" cy="10"  r="1"   fill="#fff" opacity="0.5"/>
+  <circle cx="400" cy="25"  r="1.2" fill="#fff" opacity="0.7"/>
+  <circle cx="500" cy="8"   r="0.9" fill="#fff" opacity="0.6"/>
+  <circle cx="170" cy="55"  r="0.7" fill="#fff" opacity="0.5"/>
+  <circle cx="350" cy="50"  r="1"   fill="#fff" opacity="0.4"/>
+
+  <!-- Moon -->
+  <circle cx="458" cy="55" r="32" fill="#f5e6a3" opacity="0.92"/>
+  <circle cx="468" cy="48" r="28" fill="#1a1a3a" opacity="0.25"/>
+
+  <!-- Building 1 — left tall -->
+  <rect x="10"  y="80"  width="70"  height="370" fill="#0a0a20"/>
+  <rect x="15"  y="85"  width="60"  height="365" fill="#0d0d25"/>
+
+  <!-- Building 2 -->
+  <rect x="90"  y="50"  width="85"  height="400" fill="#0f0f28"/>
+  <rect x="95"  y="55"  width="75"  height="395" fill="#111130"/>
+
+  <!-- Building 3 — mid -->
+  <rect x="185" y="110" width="55"  height="340" fill="#0a0a1e"/>
+
+  <!-- Building 4 — main tall centre -->
+  <rect x="250" y="30"  width="100" height="420" fill="#0c0c22"/>
+  <rect x="255" y="35"  width="90"  height="415" fill="#0e0e28"/>
+
+  <!-- Building 5 -->
+  <rect x="360" y="70"  width="90"  height="380" fill="#0f0f26"/>
+
+  <!-- Building 6 — right -->
+  <rect x="460" y="100" width="80"  height="350" fill="#0a0a1e"/>
+  <rect x="545" y="120" width="55"  height="330" fill="#0c0c20"/>
+
+  <!-- Windows — warm amber lights -->
+  <g fill="#e2b96f" filter="url(#window-glow)">
+    <!-- B1 windows -->
+    <rect x="22"  y="100" width="9" height="9" opacity="0.9"/>
+    <rect x="42"  y="100" width="9" height="9" opacity="0.7"/>
+    <rect x="22"  y="125" width="9" height="9" opacity="0.5"/>
+    <rect x="42"  y="140" width="9" height="9" opacity="0.8"/>
+    <rect x="22"  y="160" width="9" height="9" opacity="0.6"/>
+    <!-- B2 windows -->
+    <rect x="102" y="72"  width="10" height="9" opacity="0.9"/>
+    <rect x="120" y="72"  width="10" height="9" opacity="0.6"/>
+    <rect x="148" y="72"  width="10" height="9" opacity="0.8"/>
+    <rect x="102" y="100" width="10" height="9" opacity="0.7"/>
+    <rect x="135" y="110" width="10" height="9" opacity="0.5"/>
+    <rect x="102" y="130" width="10" height="9" opacity="0.9"/>
+    <rect x="148" y="145" width="10" height="9" opacity="0.4"/>
+    <!-- B4 windows - many lit -->
+    <rect x="262" y="55"  width="11" height="10" opacity="0.9"/>
+    <rect x="282" y="55"  width="11" height="10" opacity="0.7"/>
+    <rect x="305" y="55"  width="11" height="10" opacity="0.8"/>
+    <rect x="325" y="55"  width="11" height="10" opacity="0.5"/>
+    <rect x="262" y="85"  width="11" height="10" opacity="0.6"/>
+    <rect x="305" y="85"  width="11" height="10" opacity="0.9"/>
+    <rect x="325" y="85"  width="11" height="10" opacity="0.7"/>
+    <rect x="262" y="115" width="11" height="10" opacity="0.8"/>
+    <rect x="282" y="115" width="11" height="10" opacity="0.4"/>
+    <rect x="325" y="120" width="11" height="10" opacity="0.6"/>
+    <rect x="262" y="150" width="11" height="10" opacity="0.9"/>
+    <rect x="305" y="155" width="11" height="10" opacity="0.5"/>
+    <!-- B5 windows -->
+    <rect x="372" y="90"  width="10" height="9" opacity="0.8"/>
+    <rect x="395" y="90"  width="10" height="9" opacity="0.6"/>
+    <rect x="420" y="90"  width="10" height="9" opacity="0.9"/>
+    <rect x="372" y="118" width="10" height="9" opacity="0.5"/>
+    <rect x="420" y="118" width="10" height="9" opacity="0.7"/>
+    <rect x="395" y="135" width="10" height="9" opacity="0.9"/>
+    <!-- B6 windows -->
+    <rect x="470" y="118" width="10" height="9" opacity="0.7"/>
+    <rect x="492" y="118" width="10" height="9" opacity="0.5"/>
+    <rect x="514" y="118" width="10" height="9" opacity="0.8"/>
+    <rect x="470" y="148" width="10" height="9" opacity="0.6"/>
+    <rect x="514" y="155" width="10" height="9" opacity="0.4"/>
+  </g>
+
+  <!-- Street level glow -->
+  <rect x="0" y="380" width="600" height="70" fill="rgba(228,180,90,0.06)"/>
+  <!-- Street reflections -->
+  <rect x="0" y="420" width="600" height="30" fill="#080818" opacity="0.8"/>
+  <ellipse cx="300" cy="440" rx="200" ry="10" fill="rgba(228,180,90,0.08)"/>
+</svg>

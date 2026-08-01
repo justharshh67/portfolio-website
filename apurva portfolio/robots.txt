@@ -1,0 +1,13 @@
+# robots.txt — Apurwa Mittal Portfolio
+# https://apurwamittal.com/robots.txt
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://apurwamittal.com/sitemap.xml
+
+# Disallow access to any future admin or private paths
+Disallow: /admin/
+Disallow: /private/
+Disallow: /.kiro/

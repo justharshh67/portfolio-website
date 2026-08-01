@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="mb-bg" cx="50%" cy="50%" r="70%">
+      <stop offset="0%"   stop-color="#fff0f5"/>
+      <stop offset="100%" stop-color="#ffd6e8"/>
+    </radialGradient>
+    <filter id="petal-blur">
+      <feGaussianBlur stdDeviation="1.5"/>
+    </filter>
+    <filter id="soft-shadow">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="rgba(200,80,120,0.2)"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="450" fill="url(#mb-bg)"/>
+
+  <!-- Soft light rays from top-left -->
+  <g opacity="0.12">
+    <line x1="0" y1="0" x2="800" y2="450" stroke="#fff" stroke-width="60"/>
+    <line x1="0" y1="0" x2="700" y2="450" stroke="#fff" stroke-width="40"/>
+    <line x1="0" y1="0" x2="600" y2="450" stroke="#fff" stroke-width="20"/>
+  </g>
+
+  <!-- Background blurred blooms -->
+  <circle cx="80"  cy="200" r="70" fill="rgba(255,182,193,0.3)" filter="url(#petal-blur)"/>
+  <circle cx="700" cy="180" r="80" fill="rgba(255,160,180,0.25)" filter="url(#petal-blur)"/>
+  <circle cx="400" cy="80"  r="60" fill="rgba(255,200,210,0.2)"  filter="url(#petal-blur)"/>
+
+  <!-- FLOWER 1 — Main centre-left (fully open) -->
+  <g transform="translate(200, 230)" filter="url(#soft-shadow)">
+    <!-- Outer petals -->
+    <ellipse transform="rotate(0)"   cx="0" cy="-72" rx="22" ry="40" fill="#ff9eb5"/>
+    <ellipse transform="rotate(45)"  cx="0" cy="-72" rx="22" ry="40" fill="#ffb3c6"/>
+    <ellipse transform="rotate(90)"  cx="0" cy="-72" rx="22" ry="40" fill="#ff9eb5"/>
+    <ellipse transform="rotate(135)" cx="0" cy="-72" rx="22" ry="40" fill="#ffaec0"/>
+    <ellipse transform="rotate(180)" cx="0" cy="-72" rx="22" ry="40" fill="#ff9eb5"/>
+    <ellipse transform="rotate(225)" cx="0" cy="-72" rx="22" ry="40" fill="#ffb3c6"/>
+    <ellipse transform="rotate(270)" cx="0" cy="-72" rx="22" ry="40" fill="#ff9eb5"/>
+    <ellipse transform="rotate(315)" cx="0" cy="-72" rx="22" ry="40" fill="#ffaec0"/>
+    <!-- Inner petals -->
+    <ellipse transform="rotate(22)"  cx="0" cy="-52" rx="16" ry="30" fill="#ffccd8"/>
+    <ellipse transform="rotate(67)"  cx="0" cy="-52" rx="16" ry="30" fill="#ffccd8"/>
+    <ellipse transform="rotate(112)" cx="0" cy="-52" rx="16" ry="30" fill="#ffccd8"/>
+    <ellipse transform="rotate(157)" cx="0" cy="-52" rx="16" ry="30" fill="#ffccd8"/>
+    <ellipse transform="rotate(202)" cx="0" cy="-52" rx="16" ry="30" fill="#ffccd8"/>
+    <ellipse transform="rotate(247)" cx="0" cy="-52" rx="16" ry="30" fill="#ffccd8"/>
+    <ellipse transform="rotate(292)" cx="0" cy="-52" rx="16" ry="30" fill="#ffccd8"/>
+    <ellipse transform="rotate(337)" cx="0" cy="-52" rx="16" ry="30" fill="#ffccd8"/>
+    <!-- Centre -->
+    <circle r="28" fill="#ffee93"/>
+    <circle r="18" fill="#ffd700"/>
+    <circle r="10" fill="#ffb800"/>
+    <!-- Stamens -->
+    <circle cx="0"  cy="-20" r="3" fill="#ff8c00" opacity="0.8"/>
+    <circle cx="14" cy="-14" r="3" fill="#ff8c00" opacity="0.8"/>
+    <circle cx="20" cy="0"   r="3" fill="#ff8c00" opacity="0.8"/>
+    <circle cx="14" cy="14"  r="3" fill="#ff8c00" opacity="0.8"/>
+    <circle cx="0"  cy="20"  r="3" fill="#ff8c00" opacity="0.8"/>
+    <circle cx="-14" cy="14" r="3" fill="#ff8c00" opacity="0.8"/>
+    <circle cx="-20" cy="0"  r="3" fill="#ff8c00" opacity="0.8"/>
+    <circle cx="-14" cy="-14" r="3" fill="#ff8c00" opacity="0.8"/>
+  </g>
+
+  <!-- FLOWER 2 — Right side, slightly behind -->
+  <g transform="translate(560, 200) scale(0.78)" filter="url(#soft-shadow)">
+    <ellipse transform="rotate(0)"   cx="0" cy="-72" rx="20" ry="38" fill="#e8a0b8"/>
+    <ellipse transform="rotate(60)"  cx="0" cy="-72" rx="20" ry="38" fill="#f0adc4"/>
+    <ellipse transform="rotate(120)" cx="0" cy="-72" rx="20" ry="38" fill="#e8a0b8"/>
+    <ellipse transform="rotate(180)" cx="0" cy="-72" rx="20" ry="38" fill="#f0adc4"/>
+    <ellipse transform="rotate(240)" cx="0" cy="-72" rx="20" ry="38" fill="#e8a0b8"/>
+    <ellipse transform="rotate(300)" cx="0" cy="-72" rx="20" ry="38" fill="#f0adc4"/>
+    <circle r="26" fill="#fce68a"/>
+    <circle r="16" fill="#ffd060"/>
+  </g>
+
+  <!-- FLOWER 3 — Small bud top centre -->
+  <g transform="translate(400, 130) scale(0.5)">
+    <ellipse transform="rotate(0)"   cx="0" cy="-60" rx="16" ry="30" fill="#ffb3c6"/>
+    <ellipse transform="rotate(72)"  cx="0" cy="-60" rx="16" ry="30" fill="#ffc4d0"/>
+    <ellipse transform="rotate(144)" cx="0" cy="-60" rx="16" ry="30" fill="#ffb3c6"/>
+    <ellipse transform="rotate(216)" cx="0" cy="-60" rx="16" ry="30" fill="#ffc4d0"/>
+    <ellipse transform="rotate(288)" cx="0" cy="-60" rx="16" ry="30" fill="#ffb3c6"/>
+    <circle r="20" fill="#ffe066"/>
+    <circle r="12" fill="#ffc800"/>
+  </g>
+
+  <!-- Leaves / foliage -->
+  <path d="M160 340 Q180 290 220 310 Q200 360 160 340 Z" fill="#6aaf60" opacity="0.7"/>
+  <path d="M240 360 Q250 310 290 330 Q270 380 240 360 Z" fill="#5a9f50" opacity="0.6"/>
+  <path d="M480 330 Q510 280 540 310 Q515 355 480 330 Z" fill="#6aaf60" opacity="0.65"/>
+  <path d="M540 355 Q570 310 600 330 Q575 375 540 355 Z" fill="#5a9f50" opacity="0.55"/>
+
+  <!-- Floating petals -->
+  <ellipse cx="350" cy="100" rx="12" ry="6" fill="rgba(255,160,180,0.6)" transform="rotate(-20 350 100)"/>
+  <ellipse cx="650" cy="320" rx="10" ry="5" fill="rgba(255,140,170,0.5)" transform="rotate(15 650 320)"/>
+  <ellipse cx="120" cy="350" rx="8"  ry="4" fill="rgba(255,170,185,0.55)" transform="rotate(-35 120 350)"/>
+  <ellipse cx="720" cy="140" rx="11" ry="5" fill="rgba(255,150,175,0.5)" transform="rotate(25 720 140)"/>
+
+  <!-- Soft bokeh circles -->
+  <circle cx="680" cy="380" r="30" fill="rgba(255,200,215,0.2)"/>
+  <circle cx="100" cy="420" r="25" fill="rgba(255,180,200,0.18)"/>
+  <circle cx="500" cy="410" r="20" fill="rgba(255,210,220,0.15)"/>
+</svg>

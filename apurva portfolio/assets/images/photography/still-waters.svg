@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <linearGradient id="sw-sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%"   stop-color="#c9d8f0"/>
+      <stop offset="40%"  stop-color="#a8c8e8"/>
+      <stop offset="70%"  stop-color="#b8d4f0"/>
+      <stop offset="100%" stop-color="#d4e8f8"/>
+    </linearGradient>
+    <linearGradient id="sw-water" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%"   stop-color="#7ab8d8"/>
+      <stop offset="50%"  stop-color="#5a9cc8"/>
+      <stop offset="100%" stop-color="#3a80b8"/>
+    </linearGradient>
+    <radialGradient id="sw-sun" cx="62%" cy="28%" r="18%">
+      <stop offset="0%"   stop-color="#fff8e0" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+    <filter id="soft-blur">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="600" height="220" fill="url(#sw-sky)"/>
+  <rect width="600" height="220" fill="url(#sw-sun)"/>
+
+  <!-- Clouds -->
+  <ellipse cx="150" cy="70"  rx="80" ry="22" fill="rgba(255,255,255,0.7)"/>
+  <ellipse cx="190" cy="60"  rx="60" ry="18" fill="rgba(255,255,255,0.8)"/>
+  <ellipse cx="120" cy="65"  rx="50" ry="15" fill="rgba(255,255,255,0.6)"/>
+
+  <ellipse cx="450" cy="90"  rx="70" ry="18" fill="rgba(255,255,255,0.6)"/>
+  <ellipse cx="490" cy="80"  rx="50" ry="14" fill="rgba(255,255,255,0.7)"/>
+
+  <ellipse cx="300" cy="50"  rx="40" ry="12" fill="rgba(255,255,255,0.5)"/>
+
+  <!-- Sun glow -->
+  <circle cx="375" cy="65" r="28" fill="#fff9e0" opacity="0.85"/>
+  <circle cx="375" cy="65" r="18" fill="#fffbe8" opacity="0.95"/>
+
+  <!-- Mountain / hill silhouettes -->
+  <path d="M0 220 Q80 140 180 180 Q260 120 340 170 Q420 110 520 165 Q570 140 600 155 L600 220 Z"
+    fill="#6a9ab8" opacity="0.5"/>
+  <path d="M0 220 Q100 160 200 190 Q300 145 400 180 Q500 155 600 170 L600 220 Z"
+    fill="#8ab8d0" opacity="0.4"/>
+
+  <!-- Tree line -->
+  <path d="M0 220 Q30 200 60 210 Q80 195 110 208 Q130 190 160 205 Q190 192 220 208 Q250 195 280 210 Q320 192 360 208 Q400 190 440 205 Q470 192 510 208 Q540 195 570 208 L600 215 L600 220 Z"
+    fill="#2d6040"/>
+
+  <!-- Water surface -->
+  <rect x="0" y="220" width="600" height="230" fill="url(#sw-water)"/>
+
+  <!-- Reflection of sky in water -->
+  <rect x="0" y="220" width="600" height="230" fill="url(#sw-sky)" opacity="0.35"/>
+
+  <!-- Sun reflection on water -->
+  <ellipse cx="375" cy="290" rx="30" ry="60" fill="rgba(255,249,220,0.35)"/>
+  <ellipse cx="375" cy="350" rx="15" ry="30" fill="rgba(255,249,200,0.2)"/>
+
+  <!-- Water ripple lines -->
+  <ellipse cx="300" cy="310" rx="220" ry="6" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+  <ellipse cx="300" cy="330" rx="180" ry="5" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+  <ellipse cx="300" cy="350" rx="240" ry="5" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="1"/>
+  <ellipse cx="300" cy="375" rx="200" ry="4" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <ellipse cx="300" cy="400" rx="260" ry="4" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+
+  <!-- Reflections of trees -->
+  <path d="M0 240 Q30 255 60 245 Q80 258 110 248 Q130 262 160 250 Q190 264 220 252"
+    stroke="rgba(45,96,64,0.3)" stroke-width="2" fill="none" filter="url(#soft-blur)"/>
+
+  <!-- Foreground water lily pads -->
+  <ellipse cx="80"  cy="415" rx="28" ry="14" fill="rgba(60,120,60,0.5)"/>
+  <ellipse cx="130" cy="435" rx="22" ry="11" fill="rgba(50,110,50,0.45)"/>
+  <ellipse cx="490" cy="420" rx="25" ry="12" fill="rgba(55,115,55,0.5)"/>
+  <ellipse cx="530" cy="440" rx="18" ry="9"  fill="rgba(45,105,45,0.4)"/>
+
+  <!-- Tiny white flowers -->
+  <circle cx="80"  cy="410" r="4" fill="rgba(255,255,255,0.8)"/>
+  <circle cx="490" cy="415" r="3" fill="rgba(255,255,255,0.75)"/>
+</svg>

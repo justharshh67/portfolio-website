@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" width="400" height="560">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d2137"/>
+      <stop offset="50%" stop-color="#1a4c6e"/>
+      <stop offset="100%" stop-color="#0d2137"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#4facfe" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="560" fill="url(#bg2)"/>
+  <rect width="400" height="560" fill="url(#glow2)"/>
+
+  <!-- Hatching pattern -->
+  <g opacity="0.05">
+    <line x1="0"   y1="0"   x2="560" y2="560" stroke="#fff" stroke-width="1"/>
+    <line x1="-80" y1="0"   x2="480" y2="560" stroke="#fff" stroke-width="1"/>
+    <line x1="-160" y1="0"  x2="400" y2="560" stroke="#fff" stroke-width="1"/>
+    <line x1="80"  y1="0"   x2="640" y2="560" stroke="#fff" stroke-width="1"/>
+    <line x1="160" y1="0"   x2="720" y2="560" stroke="#fff" stroke-width="1"/>
+  </g>
+
+  <!-- Chess board stylized grid (7 squares for "Seven Moves") -->
+  <g transform="translate(105, 90)">
+    <rect width="190" height="190" fill="none" stroke="rgba(212,175,55,0.25)" stroke-width="1"/>
+    <!-- Alternating squares suggestion -->
+    <rect x="0"   y="0"   width="27" height="27" fill="rgba(212,175,55,0.12)"/>
+    <rect x="54"  y="0"   width="27" height="27" fill="rgba(212,175,55,0.12)"/>
+    <rect x="108" y="0"   width="27" height="27" fill="rgba(212,175,55,0.12)"/>
+    <rect x="162" y="0"   width="27" height="27" fill="rgba(212,175,55,0.12)"/>
+    <rect x="27"  y="27"  width="27" height="27" fill="rgba(212,175,55,0.08)"/>
+    <rect x="81"  y="27"  width="27" height="27" fill="rgba(212,175,55,0.08)"/>
+    <rect x="135" y="27"  width="27" height="27" fill="rgba(212,175,55,0.08)"/>
+    <rect x="0"   y="54"  width="27" height="27" fill="rgba(212,175,55,0.12)"/>
+    <rect x="54"  y="54"  width="27" height="27" fill="rgba(212,175,55,0.12)"/>
+    <rect x="108" y="54"  width="27" height="27" fill="rgba(212,175,55,0.12)"/>
+    <rect x="162" y="54"  width="27" height="27" fill="rgba(212,175,55,0.12)"/>
+    <!-- Grid lines -->
+    <line x1="27"  y1="0"   x2="27"  y2="190" stroke="rgba(255,255,255,0.08)" stroke-width="0.5"/>
+    <line x1="54"  y1="0"   x2="54"  y2="190" stroke="rgba(255,255,255,0.08)" stroke-width="0.5"/>
+    <line x1="81"  y1="0"   x2="81"  y2="190" stroke="rgba(255,255,255,0.08)" stroke-width="0.5"/>
+    <line x1="108" y1="0"   x2="108" y2="190" stroke="rgba(255,255,255,0.08)" stroke-width="0.5"/>
+    <line x1="135" y1="0"   x2="135" y2="190" stroke="rgba(255,255,255,0.08)" stroke-width="0.5"/>
+    <line x1="162" y1="0"   x2="162" y2="190" stroke="rgba(255,255,255,0.08)" stroke-width="0.5"/>
+    <line x1="0"   y1="27"  x2="190" y2="27"  stroke="rgba(255,255,255,0.08)" stroke-width="0.5"/>
+    <line x1="0"   y1="54"  x2="190" y2="54"  stroke="rgba(255,255,255,0.08)" stroke-width="0.5"/>
+    <line x1="0"   y1="81"  x2="190" y2="81"  stroke="rgba(255,255,255,0.08)" stroke-width="0.5"/>
+    <line x1="0"   y1="108" x2="190" y2="108" stroke="rgba(255,255,255,0.08)" stroke-width="0.5"/>
+    <line x1="0"   y1="135" x2="190" y2="135" stroke="rgba(255,255,255,0.08)" stroke-width="0.5"/>
+    <line x1="0"   y1="162" x2="190" y2="162" stroke="rgba(255,255,255,0.08)" stroke-width="0.5"/>
+    <!-- A king piece suggestion -->
+    <g transform="translate(82, 70)">
+      <rect x="10" y="0"  width="6"  height="6"  fill="#D4AF37" opacity="0.9"/>
+      <rect x="8"  y="5"  width="10" height="3"  fill="#D4AF37" opacity="0.9"/>
+      <rect x="5"  y="8"  width="16" height="14" fill="#D4AF37" opacity="0.75"
+        rx="1"/>
+      <rect x="3"  y="22" width="20" height="4"  fill="#D4AF37" opacity="0.9" rx="1"/>
+    </g>
+  </g>
+
+  <!-- Book label -->
+  <text x="200" y="62" font-family="Georgia,serif" font-size="9" letter-spacing="5"
+    fill="rgba(212,175,55,0.6)" text-anchor="middle">EBOOK</text>
+  <line x1="130" y1="70" x2="270" y2="70" stroke="rgba(212,175,55,0.2)" stroke-width="0.5"/>
+
+  <!-- Big number 7 -->
+  <text x="200" y="360" font-family="Georgia,serif" font-size="130" font-weight="300"
+    fill="rgba(255,255,255,0.04)" text-anchor="middle">7</text>
+
+  <!-- Title -->
+  <text x="200" y="400" font-family="Georgia,serif" font-size="44" font-weight="300"
+    fill="#FFFFFF" text-anchor="middle" letter-spacing="2">Seven Moves</text>
+
+  <!-- Rule -->
+  <line x1="140" y1="416" x2="260" y2="416" stroke="rgba(212,175,55,0.5)" stroke-width="1"/>
+
+  <!-- Tagline -->
+  <text x="200" y="438" font-family="Georgia,serif" font-size="10" letter-spacing="3"
+    fill="rgba(212,175,55,0.75)" text-anchor="middle">STRATEGIES FOR LIFE</text>
+
+  <!-- Author -->
+  <text x="200" y="510" font-family="Georgia,serif" font-size="14" font-weight="300"
+    fill="rgba(255,255,255,0.55)" text-anchor="middle" letter-spacing="2">Apurwa Mittal</text>
+
+  <rect x="180" y="525" width="40" height="1" fill="rgba(212,175,55,0.4)"/>
+</svg>
